@@ -64,3 +64,4 @@ include:
   - compose/$HOSTNAME/bill-split.yaml
   - compose/$HOSTNAME/tvdl.yaml
   - compose/$HOSTNAME/affine.yaml
+  - compose/$HOSTNAME/hp-scan.yaml
