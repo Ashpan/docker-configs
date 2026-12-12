@@ -7,7 +7,7 @@ services:
       - PRINTER_IP=${PRINTER_IP}
       - PRINTER_PORT=8290
     ports:
-      - 8099:5000
+      - 127.0.0.1:8095:5000
     networks:
       - caddy_proxy
     restart: unless-stopped
