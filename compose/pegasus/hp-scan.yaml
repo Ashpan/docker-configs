@@ -1,0 +1,16 @@
+services:
+  hp-scan:
+    container_name: hp-scan
+    build:
+      context: https://github.com/Ashpan/hp-m1212nf-cli-scan.git#main
+    environment:
+      - PRINTER_IP=${PRINTER_IP}
+      - PRINTER_PORT=8290
+    ports:
+      - 8099:5000
+    networks:
+      - caddy_proxy
+    restart: unless-stopped
+networks:
+  caddy_proxy:
+    external: true
